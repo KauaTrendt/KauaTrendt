@@ -2,7 +2,7 @@
 
 🎓 Estudante de Engenharia de Software (Universidade La Salle) | 💻 Técnico em Eletromecânica migrando para TI | 🌱 Aprendendo Python, lógica de programação e Git/GitHub na prática
 
-🚀 Sobre mim
+### 🚀 Sobre mim
 
 Tenho 21 anos e sou de São Leopoldo/RS.
 
@@ -14,7 +14,7 @@ Fora do computador: músicas e jogos 🎮
 
 Meu objetivo é crescer em TI, desenvolver a capacidade de resolver problemas complexos e criar sistemas complexos.
 
-🛠️ Tecnologias e ferramentas
+### 🛠️ Tecnologias e ferramentas
 
 !Python
 
