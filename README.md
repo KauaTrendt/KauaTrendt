@@ -22,7 +22,7 @@ Meu objetivo é crescer em TI, desenvolver a capacidade de resolver problemas co
 
 !GitHub
 
-📫 Como me encontrar
+###📫 Como me encontrar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kauã-s-t-30802b377?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
