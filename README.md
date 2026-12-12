@@ -1,16 +1,21 @@
-## Hi there 👋
+Olá, eu sou o Kauã 👋
+🎓 Estudante de Engenharia de Software (Universidade La Salle) | 💻 Técnico em Eletromecânica migrando para TI | 🌱 Aprendendo Python, lógica de programação e Git/GitHub na prática
 
-<!--
-**KauaTrendt/KauaTrendt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Sobre mim
+Tenho 21 anos e sou de São Leopoldo/RS.
+Vim da manutenção industrial e hoje estou migrando para a área de tecnologia.
+Gosto de entender como as coisas funcionam por dentro, seja uma máquina ou um código.
+Fora do computador: músicas e jogos 🎮
+Meu objetivo é crescer em TI, desenvolver a capacidade de resolver problemas complexos e criar sistemas complexos.
 
-Here are some ideas to get you started:
+🛠️ Tecnologias e ferramentas
+!Python
+!Git
+!GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Como me encontrar
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)]https://www.linkedin.com/in/kauã-s-t-30802b377?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+---
+
+⭐ Aberto a oportunidades para estagio em suporte de TI e desenvolvimento!
