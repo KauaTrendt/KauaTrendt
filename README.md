@@ -1,4 +1,4 @@
-###Olá, eu sou o Kauã 👋
+###  Olá, eu sou o Kauã 👋
 
 🎓 Estudante de Engenharia de Software (Universidade La Salle) | 💻 Técnico em Eletromecânica migrando para TI | 🌱 Aprendendo Python, lógica de programação e Git/GitHub na prática
 
